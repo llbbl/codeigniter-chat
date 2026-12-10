@@ -135,22 +135,22 @@
         },
         {
             "name": "codeigniter4/framework",
-            "version": "v4.7.6",
+            "version": "v4.7.7",
             "source": {
                 "type": "git",
                 "url": "https://github.com/codeigniter4/framework.git",
-                "reference": "d755dca632526b116e4611eea9e303505fa6889a"
+                "reference": "d88bbbd73165e5aec344cce79b7d6357e8c9b367"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/codeigniter4/framework/zipball/d755dca632526b116e4611eea9e303505fa6889a",
-                "reference": "d755dca632526b116e4611eea9e303505fa6889a",
+                "url": "https://api.github.com/repos/codeigniter4/framework/zipball/d88bbbd73165e5aec344cce79b7d6357e8c9b367",
+                "reference": "d88bbbd73165e5aec344cce79b7d6357e8c9b367",
                 "shasum": ""
             },
             "require": {
                 "ext-intl": "*",
                 "ext-mbstring": "*",
-                "laminas/laminas-escaper": "^2.18",
+                "laminas/laminas-escaper": "~2.18.0",
                 "php": "^8.2",
                 "psr/log": "^3.0"
             },
@@ -158,7 +158,7 @@
                 "codeigniter/coding-standard": "^1.7",
                 "fakerphp/faker": "^1.24",
                 "friendsofphp/php-cs-fixer": "^3.47.1",
-                "kint-php/kint": "^6.1",
+                "kint-php/kint": "^6.1.1",
                 "mikey179/vfsstream": "^1.6.12",
                 "nexusphp/cs-config": "^3.6",
                 "phpunit/phpunit": "^10.5.16 || ^11.2",
@@ -208,7 +208,7 @@
                 "slack": "https://codeigniterchat.slack.com",
                 "source": "https://github.com/codeigniter4/CodeIgniter4"
             },
-            "time": "2026-11-01T18:17:59+00:00"
+            "time": "2026-12-06T18:50:01+00:00"
         },
         {
             "name": "composer/pcre",
